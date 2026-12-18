@@ -1,0 +1,9 @@
+@model ShoppingWeb.Models.SanPham
+@{ ViewData["Title"] = "Xóa"; }
+
+<h2>Xác nhận xóa sản phẩm</h2>
+<p>Bạn có chắc muốn xóa: <b>@Model.Ma - @Model.Ten</b>?</p>
+<form asp-action="Delete" method="post">
+    <input type="hidden" asp-for="Ma" />
+    <button type="submit">Xóa</button> | <a asp-action="Index">Quay lại</a>
+</form>

@@ -1,0 +1,9 @@
+@model ShoppingWeb.Models.SanPham
+@{ ViewData["Title"] = "Chi tiết"; }
+
+<h2>Chi tiết sản phẩm</h2>
+<p><b>Mã:</b> @Model.Ma</p>
+<p><b>Tên:</b> @Model.Ten</p>
+<p><b>Giá:</b> @Model.Gia</p>
+<p><b>Danh mục:</b> @Model.DanhMuc?.Ten</p>
+<a asp-action="Edit" asp-route-id="@Model.Ma">Sửa</a> | <a asp-action="Index">Quay lại</a>

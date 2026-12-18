@@ -1,0 +1,11 @@
+@model ShoppingWeb.Models.SanPham
+@{ ViewData["Title"] = "Thêm mới"; }
+
+<h2>Thêm sản phẩm</h2>
+<form asp-action="Create" method="post">
+    <div><label>Mã:</label> <input asp-for="Ma" required /></div>
+    <div><label>Tên:</label> <input asp-for="Ten" required /></div>
+    <div><label>Giá:</label> <input asp-for="Gia" type="number" /></div>
+    <div><label>Danh mục:</label> <select asp-for="DanhMucMa" asp-items="ViewBag.DanhMucMa"></select></div>
+    <button type="submit">Lưu</button> | <a asp-action="Index">Quay lại</a>
+</form>
